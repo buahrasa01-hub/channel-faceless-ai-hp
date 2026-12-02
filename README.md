@@ -2,7 +2,7 @@
 
 Repo pendamping tutorial YouTube **#19 "Channel YouTube Faceless pakai AI Gratis dari HP"** — semua contoh di sini **FIKTIF**, dibuat hanya untuk belajar.
 
-Video tutorial: (tautan diisi setelah upload — produksi 1 Des 2026, upload ditahan menunggu slot bebas)
+Video tutorial: https://youtu.be/jqJb0-DVqWQ
 
 ## Isi Repo
 
